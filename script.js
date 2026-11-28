@@ -1345,7 +1345,7 @@ function initSubpageUI(signal) {
             const data = await res.json();
             if (res.ok && data.success) {
                 btn.textContent = 'MESSAGE SENT ✓';
-                setStatus('Your message was delivered directly to Saiteja\'s Gmail.', 'ok');
+                setStatus('Your message was delivered to Saiteja.', 'ok');
                 form.reset();
             } else {
                 btn.textContent = orig;
