@@ -621,10 +621,9 @@ function initCrystalScene(signal) {
     const camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 0.1, 100);
     camera.position.set(0, 0, 11.2);
 
-    const isSubpage = document.body.classList.contains('subpage');
-    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: !isSubpage });
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
     renderer.setSize(window.innerWidth, window.innerHeight);
-    renderer.setPixelRatio(isSubpage ? 1 : Math.min(window.devicePixelRatio, 1.35));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.35));
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.3;
 
@@ -1041,8 +1040,8 @@ function initCrystalScene(signal) {
     glintFlare.scale.set(1.45, 1.45, 1);
     cluster.add(glintFlare);
 
-    // --- Sparkling Particles Around the Crystals (Tuned for low GPU/CPU overhead) ---
-    const dustCount = isSubpage ? 240 : 620;
+    // --- Sparkling Particles Around the Crystals ---
+    const dustCount = 620;
     const dustGeo = new THREE.BufferGeometry();
     const dustPos = new Float32Array(dustCount * 3);
     const dustCol = new Float32Array(dustCount * 3);
@@ -1095,7 +1094,7 @@ function initCrystalScene(signal) {
     cluster.add(dustPoints);
 
     // --- Soft Out-of-Focus Bokeh Motes ---
-    const bokehCount = isSubpage ? 35 : 70;
+    const bokehCount = 70;
     const bokehGeo = new THREE.BufferGeometry();
     const bokehPos = new Float32Array(bokehCount * 3);
     const bokehCol = new Float32Array(bokehCount * 3);
@@ -1181,15 +1180,12 @@ function initCrystalScene(signal) {
         scrollTimer = setTimeout(() => { scrollBusy = false; }, 140);
     }, { passive: true, signal });
 
-    // --- Render Loop (Pauses on Modal/Hidden/Scroll + 30fps cap on subpages) ---
+    // --- Render Loop (Pauses on Modal/Hidden/Scroll) ---
     const clock = new THREE.Clock();
-    let lastRender = 0;
-    (function animate(now = 0) {
+    (function animate() {
         if (signal.aborted) return;
         crystalRaf = requestAnimationFrame(animate);
         if (document.hidden || modalPaused || scrollBusy) return;
-        if (isSubpage && now - lastRender < 32) return;
-        lastRender = now;
 
         const t = clock.getElapsedTime();
 
@@ -1264,22 +1260,6 @@ function initSubpageUI(signal) {
             mobileDrawer?.setAttribute('aria-hidden', 'true');
         }, { signal });
     });
-
-    // Skills filter tabs (skills.html)
-    const skillTabs = document.querySelectorAll('#skill-tabs .sub-pill');
-    const skillCards = document.querySelectorAll('.sub-skill-card');
-    if (skillTabs.length) {
-        skillTabs.forEach(tab => {
-            tab.addEventListener('click', () => {
-                skillTabs.forEach(t => t.classList.remove('active'));
-                tab.classList.add('active');
-                const cat = tab.dataset.cat;
-                skillCards.forEach(card => {
-                    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
-                });
-            }, { signal });
-        });
-    }
 
     // Device-aware Gmail target: Desktop -> Gmail Compose webpage, Mobile -> mailto app
     const gmailLink = document.querySelector('.sc-gmail');
@@ -1745,7 +1725,6 @@ function initAchievementsGallery(signal) {
         });
     };
     layoutRing();
-    window.addEventListener('resize', layoutRing);
 
     // 5. Continuous Auto-Rotation + Hover Pause + Drag Spin
     let angle = 0;
