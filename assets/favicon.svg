@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <radialGradient id="bgGlow2" cx="30%" cy="25%" r="75%">
+      <stop offset="0%" stop-color="#17203d"/>
+      <stop offset="60%" stop-color="#070b17"/>
+      <stop offset="100%" stop-color="#03050c"/>
+    </radialGradient>
+    <linearGradient id="rim2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="stGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bgGlow2)" stroke="url(#rim2)" stroke-width="2.4"/>
+  <!-- Stylized ST Monogram -->
+  <path d="M28.5 21.5H16.5C14.3 21.5 12.5 23.3 12.5 25.5V29.2C12.5 31.4 14.3 33.2 16.5 33.2H25.2C27.4 33.2 29.2 35 29.2 37.2V40.8C29.2 43 27.4 44.8 25.2 44.8H12.5" stroke="url(#stGrad2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35.5 21.5H52M43.8 21.5V44.8" stroke="url(#stGrad2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="51" cy="44" r="3" fill="#34d399"/>
+</svg>
