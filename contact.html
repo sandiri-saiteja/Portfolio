@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Sandiri Saiteja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loaded subpage contact-page">
+    <!-- Page-Open Direct Signal Uplink Transition -->
+    <div class="contact-transition" id="contact-transition" aria-hidden="true">
+        <div class="con-curtain"></div>
+        <div class="con-pulse-ring cr1"></div>
+        <div class="con-pulse-ring cr2"></div>
+        <div class="con-hud">
+            <svg class="con-beacon-svg" viewBox="0 0 80 80" width="70" height="70" fill="none">
+                <circle cx="40" cy="40" r="32" stroke="url(#conGrad)" stroke-width="1.4" stroke-dasharray="6 4"/>
+                <ellipse cx="40" cy="40" rx="32" ry="13" stroke="#7dd3fc" stroke-opacity="0.6" stroke-width="1.2"/>
+                <ellipse cx="40" cy="40" rx="13" ry="32" stroke="#f472b6" stroke-opacity="0.55" stroke-width="1.2"/>
+                <circle cx="40" cy="40" r="4.5" fill="#7dd3fc"/>
+                <defs>
+                    <linearGradient id="conGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#38bdf8"/>
+                        <stop offset="50%" stop-color="#f472b6"/>
+                        <stop offset="100%" stop-color="#a78bfa"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="con-trans-label">ESTABLISHING DIRECT UPLINK</span>
+            <span class="con-trans-sub">GMAIL · LINKEDIN · GITHUB · DIRECT MESSAGE</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <canvas id="contact-bg-canvas" aria-label="Interactive 3D Signal Globe Scene"></canvas>
+    <div class="contact-atmosphere" aria-hidden="true"></div>
+
+    <main class="page-shell">
+        <header class="topbar">
+            <a href="index.html?skipIntro=1" class="brand" aria-label="Sandiri Sai Teja Home">
+                <svg class="brand-mark" viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
+                    <path d="M5 6.5L13 3L13 21.5L5 25V6.5Z" fill="currentColor" fill-opacity="0.92"/>
+                    <path d="M13 3L23 7.5V25L15 21.5V10.5L13 9.5V3Z" fill="currentColor" fill-opacity="0.58"/>
+                    <path d="M15 14.5L23 18V25L15 21.5V14.5Z" fill="currentColor" fill-opacity="0.88"/>
+                </svg>
+                <span class="brand-name">SAI TEJA</span>
+            </a>
+
+            <nav class="nav-center" aria-label="Primary Navigation">
+                <a href="index.html?skipIntro=1" class="nav-item" data-num="01"><span class="nav-row"><span class="nav-label">ABOUT ME</span><span class="nav-code">—01</span></span><span class="nav-dot"></span></a>
+                <a href="achievements.html" class="nav-item" data-num="02"><span class="nav-row"><span class="nav-label">MY ACHIEVEMENTS</span><span class="nav-code">—02</span></span><span class="nav-dot"></span></a>
+                <a href="skills.html" class="nav-item" data-num="03"><span class="nav-row"><span class="nav-label">MY SKILLS</span><span class="nav-code">—03</span></span><span class="nav-dot"></span></a>
+                <a href="journey.html" class="nav-item" data-num="04"><span class="nav-row"><span class="nav-label">QUALIFICATIONS</span><span class="nav-code">—04</span></span><span class="nav-dot"></span></a>
+                <a href="interests.html" class="nav-item" data-num="05"><span class="nav-row"><span class="nav-label">MY INTERESTS</span><span class="nav-code">—05</span></span><span class="nav-dot"></span></a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="contact.html" class="contact-pill">CONTACT ME</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open Menu"><span></span><span></span></button>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <a href="index.html?skipIntro=1" class="drawer-link">ABOUT ME <span>—01</span></a>
+            <a href="achievements.html" class="drawer-link">MY ACHIEVEMENTS <span>—02</span></a>
+            <a href="skills.html" class="drawer-link">MY SKILLS <span>—03</span></a>
+            <a href="journey.html" class="drawer-link">QUALIFICATIONS <span>—04</span></a>
+            <a href="interests.html" class="drawer-link">MY INTERESTS <span>—05</span></a>
+            <a href="contact.html" class="drawer-link">CONTACT ME</a>
+        </div>
+
+        <section class="subpage-main contact-stage-main">
+            <div class="contact-holo-header">
+                <span class="ach-holo-sub con-eyebrow">SANDIRI SAITEJA | DIRECT UPLINK</span>
+                <h1 class="ach-holo-title con-title">CONTACT ME</h1>
+                <p class="ach-holo-hint">Connect directly on Gmail, LinkedIn, or GitHub — or send a message instantly</p>
+                <div class="qual-hud-strip con-hud-strip" aria-hidden="true">
+                    <span class="chs-dot"></span>
+                    <span>ONLINE · OPEN FOR INTERNSHIPS &amp; COLLABORATIONS</span>
+                </div>
+            </div>
+
+            <div class="sub-grid contact-grid">
+                <article class="sub-card contact-holo-card">
+                    <span class="sub-card-k">YOU CAN CONTACT ME THROUGH</span>
+                    <h2>Sandiri Saiteja</h2>
+                    <div class="social-circles-grid" aria-label="Contact Platforms">
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sandirisaiteja42007@gmail.com" target="_blank" rel="noopener" class="social-item sc-gmail" aria-label="Compose Gmail to sandirisaiteja42007@gmail.com">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                                    <path fill="#EA4335" d="M20 6v12a1 1 0 0 1-1 1h-2V9.8l-5 3.7-5-3.7V19H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1.6-.8L12 10l6.4-4.8A1 1 0 0 1 20 6z"/>
+                                    <path fill="#4285F4" d="M4 6v12a1 1 0 0 0 1 1h2V9.8L4 7.5V6z"/>
+                                    <path fill="#34A853" d="M17 9.8V19h2a1 1 0 0 0 1-1V7.5l-3 2.3z"/>
+                                    <path fill="#FBBC05" d="M4 7.5l3 2.3V6.3L5.6 5.2A1 1 0 0 0 4 6v1.5z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">Gmail</span>
+                        </a>
+
+                        <button type="button" class="social-item sc-facebook" data-unavailable="Facebook" aria-label="Facebook (Not available)">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                                    <path fill="#1877F2" d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">Facebook</span>
+                        </button>
+
+                        <button type="button" class="social-item sc-x" data-unavailable="X" aria-label="X (Not available)">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                                    <path fill="#F8FAFC" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">X</span>
+                        </button>
+
+                        <a href="https://www.linkedin.com/in/saiteja-sandiri-9718073a6" target="_blank" rel="noopener" class="social-item sc-linkedin" aria-label="LinkedIn">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+                                    <path fill="#0A66C2" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">LinkedIn</span>
+                        </a>
+
+                        <a href="https://github.com/sandiri-saiteja" target="_blank" rel="noopener" class="social-item sc-github" aria-label="GitHub">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                                    <path fill="#F8FAFC" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">GitHub</span>
+                        </a>
+
+                        <button type="button" class="social-item sc-instagram" data-unavailable="Instagram" aria-label="Instagram (Not available)">
+                            <span class="social-circle">
+                                <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#F58529"/>
+                                            <stop offset="50%" stop-color="#DD2A7B"/>
+                                            <stop offset="100%" stop-color="#8134AF"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path fill="url(#igGrad)" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                                </svg>
+                            </span>
+                            <span class="social-label">Instagram</span>
+                        </button>
+                    </div>
+                </article>
+
+                <div class="contact-or-divider" aria-hidden="true">
+                    <span>(OR)</span>
+                </div>
+
+                <article class="sub-card contact-holo-card">
+                    <span class="sub-card-k">SEND A MESSAGE</span>
+                    <form class="sub-form" id="sub-contact-form">
+                        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none;">
+                        <div class="sub-field">
+                            <input type="text" id="sc-name" name="name" required placeholder=" ">
+                            <label for="sc-name">Your Name</label>
+                        </div>
+                        <div class="sub-field">
+                            <input type="email" id="sc-email" name="email" required placeholder=" ">
+                            <label for="sc-email">Email Address</label>
+                        </div>
+                        <div class="sub-field">
+                            <textarea id="sc-msg" name="message" rows="3" required placeholder=" "></textarea>
+                            <label for="sc-msg">Message</label>
+                        </div>
+                        <button type="submit" class="sub-submit" id="sub-send-btn">SEND MESSAGE &rarr;</button>
+                        <p class="contact-form-status" id="sub-form-status" aria-live="polite"></p>
+                    </form>
+                </article>
+            </div>
+
+            <div class="sub-page-nav">
+                <a href="interests.html">&larr; 05. MY INTERESTS</a>
+                <a href="index.html?skipIntro=1">BACK TO ABOUT ME &rarr;</a>
+            </div>
+        </section>
+
+        <footer class="bottom-bar">
+            <button type="button" class="sound-toggle active" id="sound-toggle" aria-label="Toggle Ambient Sound" aria-pressed="true" title="Mute Background Music">
+                <span class="sound-icon-ring" aria-hidden="true">
+                    <svg class="icon-muted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                    <svg class="icon-unmuted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </span>
+                <span class="sound-label">Mute music</span>
+            </button>
+            <span class="bottom-rule seg-1" aria-hidden="true"></span>
+            <span class="bottom-rule seg-2" aria-hidden="true"></span>
+            <div class="bottom-motto"><span>INNOVATION</span><span class="motto-dot">·</span><span>CREATIVITY</span><span class="motto-dot">·</span><span>IMPACT</span></div>
+            <span class="bottom-rule seg-3" aria-hidden="true"></span>
+        </footer>
+    </main>
+
+    <!-- Unavailable Platform Popup Modal -->
+    <div class="unavail-modal" id="unavailable-modal" aria-hidden="true">
+        <div class="unavail-card" role="dialog" aria-modal="true" aria-labelledby="unavail-title">
+            <button type="button" class="unavail-close" id="unavail-close" aria-label="Close Popup">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+            <div class="unavail-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </div>
+            <span class="unavail-platform" id="unavail-platform">PLATFORM</span>
+            <h2 class="unavail-title" id="unavail-title">Not available</h2>
+            <p class="unavail-sub">This connecting platform is not added yet.</p>
+            <button type="button" class="unavail-ok" id="unavail-ok">OK, CLOSE</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

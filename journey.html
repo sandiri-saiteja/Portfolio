@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qualifications | Sandiri Saiteja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loaded subpage qual-page">
+    <!-- Page-Open Academic Archive Vault Transition -->
+    <div class="qual-transition" id="qual-transition" aria-hidden="true">
+        <div class="ql-door ql-door-left"></div>
+        <div class="ql-door ql-door-right"></div>
+        <div class="ql-seam-beam"></div>
+        <div class="ql-crest-hud">
+            <svg class="ql-crest-svg" viewBox="0 0 88 88" width="76" height="76" fill="none">
+                <circle cx="44" cy="44" r="37" stroke="url(#qlGoldCyan)" stroke-width="1.3" stroke-dasharray="10 6"/>
+                <circle cx="44" cy="44" r="27" stroke="#fbbf24" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="4 4"/>
+                <polygon points="44,12 72,44 44,76 16,44" stroke="url(#qlGoldCyan)" stroke-width="1.8" fill="rgba(56,189,248,0.08)"/>
+                <circle cx="44" cy="44" r="5" fill="#fde68a"/>
+                <defs>
+                    <linearGradient id="qlGoldCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fbbf24"/>
+                        <stop offset="50%" stop-color="#38bdf8"/>
+                        <stop offset="100%" stop-color="#c084fc"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="ql-trans-label">UNLOCKING ACADEMIC ARCHIVE</span>
+            <span class="ql-trans-sub">VERIFIED CREDENTIALS · SCORE CARDS · MARK MEMOS</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <canvas id="qual-bg-canvas" aria-label="Interactive 3D Astral Orrery Scene"></canvas>
+    <div class="qual-atmosphere" aria-hidden="true"></div>
+
+    <main class="page-shell">
+        <header class="topbar">
+            <a href="index.html?skipIntro=1" class="brand" aria-label="Sandiri Sai Teja Home">
+                <svg class="brand-mark" viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
+                    <path d="M5 6.5L13 3L13 21.5L5 25V6.5Z" fill="currentColor" fill-opacity="0.92"/>
+                    <path d="M13 3L23 7.5V25L15 21.5V10.5L13 9.5V3Z" fill="currentColor" fill-opacity="0.58"/>
+                    <path d="M15 14.5L23 18V25L15 21.5V14.5Z" fill="currentColor" fill-opacity="0.88"/>
+                </svg>
+                <span class="brand-name">SAI TEJA</span>
+            </a>
+
+            <nav class="nav-center" aria-label="Primary Navigation">
+                <a href="index.html?skipIntro=1" class="nav-item" data-num="01"><span class="nav-row"><span class="nav-label">ABOUT ME</span><span class="nav-code">—01</span></span><span class="nav-dot"></span></a>
+                <a href="achievements.html" class="nav-item" data-num="02"><span class="nav-row"><span class="nav-label">MY ACHIEVEMENTS</span><span class="nav-code">—02</span></span><span class="nav-dot"></span></a>
+                <a href="skills.html" class="nav-item" data-num="03"><span class="nav-row"><span class="nav-label">MY SKILLS</span><span class="nav-code">—03</span></span><span class="nav-dot"></span></a>
+                <a href="journey.html" class="nav-item active" data-num="04"><span class="nav-row"><span class="nav-label">QUALIFICATIONS</span><span class="nav-code">—04</span></span><span class="nav-dot"></span></a>
+                <a href="interests.html" class="nav-item" data-num="05"><span class="nav-row"><span class="nav-label">MY INTERESTS</span><span class="nav-code">—05</span></span><span class="nav-dot"></span></a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="contact.html" class="contact-pill">CONTACT ME</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open Menu"><span></span><span></span></button>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <a href="index.html?skipIntro=1" class="drawer-link">ABOUT ME <span>—01</span></a>
+            <a href="achievements.html" class="drawer-link">MY ACHIEVEMENTS <span>—02</span></a>
+            <a href="skills.html" class="drawer-link">MY SKILLS <span>—03</span></a>
+            <a href="journey.html" class="drawer-link">QUALIFICATIONS <span>—04</span></a>
+            <a href="interests.html" class="drawer-link">MY INTERESTS <span>—05</span></a>
+            <a href="contact.html" class="drawer-link">CONTACT ME</a>
+        </div>
+
+        <section class="subpage-main qual-stage-main">
+            <div class="qual-holo-header">
+                <span class="ach-holo-sub qual-eyebrow">SANDIRI SAITEJA | ACADEMIC ARCHIVE</span>
+                <h1 class="ach-holo-title qual-title">QUALIFICATIONS</h1>
+                <p class="ach-holo-hint">Hover cards for 3D tilt · Click any thumbnail to zoom · Click card for complete marks breakdown</p>
+                <div class="qual-hud-strip" aria-hidden="true">
+                    <span class="qhs-dot"></span>
+                    <span>04 VERIFIED RECORDS · 9.2 CGPA · 91.6% INTER · JEE &amp; EAPCET</span>
+                </div>
+            </div>
+
+            <div class="sub-grid" id="qualifications-grid">
+                <!-- Populated dynamically from QUALIFICATIONS_DATA in script.js -->
+            </div>
+
+            <div class="sub-page-nav">
+                <a href="skills.html">&larr; 03. MY SKILLS</a>
+                <a href="interests.html">05. MY INTERESTS &rarr;</a>
+            </div>
+        </section>
+
+        <footer class="bottom-bar">
+            <button type="button" class="sound-toggle active" id="sound-toggle" aria-label="Toggle Ambient Sound" aria-pressed="true" title="Mute Background Music">
+                <span class="sound-icon-ring" aria-hidden="true">
+                    <svg class="icon-muted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                    <svg class="icon-unmuted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </span>
+                <span class="sound-label">Mute music</span>
+            </button>
+            <span class="bottom-rule seg-1" aria-hidden="true"></span>
+            <span class="bottom-rule seg-2" aria-hidden="true"></span>
+            <div class="bottom-motto"><span>INNOVATION</span><span class="motto-dot">·</span><span>CREATIVITY</span><span class="motto-dot">·</span><span>IMPACT</span></div>
+            <span class="bottom-rule seg-3" aria-hidden="true"></span>
+        </footer>
+    </main>
+
+    <!-- Qualification & Mark Memo Preview Modal -->
+    <div class="ach-popup-backdrop" id="memo-popup-backdrop" aria-hidden="true">
+        <div class="ach-popup-card" id="memo-popup-card" role="dialog" aria-modal="true" aria-labelledby="mp-title">
+            <div class="ap-glow-border" aria-hidden="true"></div>
+            <button type="button" class="ap-close" id="mp-close" aria-label="Close Popup">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+
+            <div class="ap-header">
+                <span class="ap-code" id="mp-code">QUAL 01</span>
+                <span class="ap-category" id="mp-category">ACADEMIC RECORD</span>
+            </div>
+
+            <h2 class="ap-title" id="mp-title">Qualification Title</h2>
+            <p class="ap-subtitle" id="mp-subtitle">Institution &amp; Board</p>
+
+            <div class="ap-cert-wrap" id="mp-memo-wrap">
+                <img id="mp-img" src="" alt="Mark Memo Preview" title="Click image to view full screen">
+                <span class="ap-zoom-hint" id="mp-zoom-hint">CLICK IMAGE TO ENLARGE</span>
+                <div class="ap-memo-empty" id="mp-memo-empty">
+                    <span>MEMO FILE PENDING</span>
+                    <p>Share or drop your scanned mark memo (PDF/JPG/PNG) in chat to attach it here.</p>
+                </div>
+                <a id="mp-memo-link" class="ap-cert-link" href="#" target="_blank" rel="noopener">VIEW ORIGINAL FILE &nearr;</a>
+            </div>
+
+            <p class="ap-desc" id="mp-desc">Record details here.</p>
+
+            <div class="ap-metrics" id="mp-metrics"></div>
+            <ul class="ap-points" id="mp-points"></ul>
+            <div class="ap-tags" id="mp-tags"></div>
+
+            <div class="ap-footer">
+                <button type="button" class="ap-nav-btn" id="mp-prev-btn">&larr; PREV RECORD</button>
+                <button type="button" class="ap-nav-btn" id="mp-next-btn">NEXT RECORD &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full-Size Memo & Result Image Lightbox Popup -->
+    <div class="memo-lightbox" id="memo-lightbox" aria-hidden="true">
+        <div class="memo-lightbox-card" role="dialog" aria-modal="true" aria-labelledby="mlb-title">
+            <button type="button" class="ap-close mlb-close" id="mlb-close" aria-label="Close Image Popup">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+            <div class="mlb-head">
+                <span class="ap-code" id="mlb-code">QUAL 01</span>
+                <h3 class="mlb-title" id="mlb-title">Document Preview</h3>
+            </div>
+            <div class="mlb-img-frame">
+                <img id="mlb-img" src="" alt="Full Size Mark Memo / Result">
+            </div>
+            <div class="mlb-foot">
+                <button type="button" class="ap-nav-btn" id="mlb-prev">&larr; PREV IMAGE</button>
+                <a id="mlb-open-orig" class="ap-nav-btn mlb-open-orig" href="#" target="_blank" rel="noopener">OPEN ORIGINAL &nearr;</a>
+                <button type="button" class="ap-nav-btn" id="mlb-next">NEXT IMAGE &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

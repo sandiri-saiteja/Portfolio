@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills | Sandiri Saiteja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loaded subpage skills-page">
+    <!-- Page-Open Cyber-Core Aperture Transition -->
+    <div class="skills-transition" id="skills-transition" aria-hidden="true">
+        <div class="sk-shutter sk-shutter-top"></div>
+        <div class="sk-shutter sk-shutter-bot"></div>
+        <div class="sk-seam-beam"></div>
+        <div class="sk-core-hud">
+            <svg class="sk-core-hex" viewBox="0 0 80 80" width="68" height="68" fill="none">
+                <polygon points="40,5 70,22 70,58 40,75 10,58 10,22" stroke="url(#skHexGrad)" stroke-width="2" fill="rgba(56,189,248,0.08)"/>
+                <polygon points="40,16 60,28 60,52 40,64 20,52 20,28" stroke="#bae6fd" stroke-width="1.2" stroke-dasharray="6 4"/>
+                <circle cx="40" cy="40" r="5" fill="#7dd3fc"/>
+                <defs>
+                    <linearGradient id="skHexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#38bdf8"/>
+                        <stop offset="50%" stop-color="#34d399"/>
+                        <stop offset="100%" stop-color="#e879f9"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="sk-trans-label">INITIALIZING ENGINEERING ARSENAL</span>
+            <span class="sk-trans-bar"><i></i></span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+    <canvas id="skills-bg-canvas" aria-hidden="true"></canvas>
+    <div class="skills-atmosphere" aria-hidden="true"></div>
+
+    <main class="page-shell">
+        <header class="topbar">
+            <a href="index.html?skipIntro=1" class="brand" aria-label="Sandiri Sai Teja Home">
+                <svg class="brand-mark" viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
+                    <path d="M5 6.5L13 3L13 21.5L5 25V6.5Z" fill="currentColor" fill-opacity="0.92"/>
+                    <path d="M13 3L23 7.5V25L15 21.5V10.5L13 9.5V3Z" fill="currentColor" fill-opacity="0.58"/>
+                    <path d="M15 14.5L23 18V25L15 21.5V14.5Z" fill="currentColor" fill-opacity="0.88"/>
+                </svg>
+                <span class="brand-name">SAI TEJA</span>
+            </a>
+
+            <nav class="nav-center" aria-label="Primary Navigation">
+                <a href="index.html?skipIntro=1" class="nav-item" data-num="01"><span class="nav-row"><span class="nav-label">ABOUT ME</span><span class="nav-code">—01</span></span><span class="nav-dot"></span></a>
+                <a href="achievements.html" class="nav-item" data-num="02"><span class="nav-row"><span class="nav-label">MY ACHIEVEMENTS</span><span class="nav-code">—02</span></span><span class="nav-dot"></span></a>
+                <a href="skills.html" class="nav-item active" data-num="03"><span class="nav-row"><span class="nav-label">MY SKILLS</span><span class="nav-code">—03</span></span><span class="nav-dot"></span></a>
+                <a href="journey.html" class="nav-item" data-num="04"><span class="nav-row"><span class="nav-label">QUALIFICATIONS</span><span class="nav-code">—04</span></span><span class="nav-dot"></span></a>
+                <a href="interests.html" class="nav-item" data-num="05"><span class="nav-row"><span class="nav-label">MY INTERESTS</span><span class="nav-code">—05</span></span><span class="nav-dot"></span></a>
+            </nav>
+
+            <div class="nav-right">
+                <a href="contact.html" class="contact-pill">CONTACT ME</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open Menu"><span></span><span></span></button>
+            </div>
+        </header>
+
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <a href="index.html?skipIntro=1" class="drawer-link">ABOUT ME <span>—01</span></a>
+            <a href="achievements.html" class="drawer-link">MY ACHIEVEMENTS <span>—02</span></a>
+            <a href="skills.html" class="drawer-link">MY SKILLS <span>—03</span></a>
+            <a href="journey.html" class="drawer-link">QUALIFICATIONS <span>—04</span></a>
+            <a href="interests.html" class="drawer-link">MY INTERESTS <span>—05</span></a>
+            <a href="contact.html" class="drawer-link">CONTACT ME</a>
+        </div>
+
+        <section class="subpage-main skills-stage-main">
+            <div class="skills-holo-header">
+                <span class="ach-holo-sub">SANDIRI SAITEJA | ENGINEERING ARSENAL</span>
+                <h1 class="ach-holo-title">MY SKILLS</h1>
+                <p class="ach-holo-hint">Hover cards for 3D telemetry tilt · Click any project below to inspect architecture</p>
+                <div class="skills-hud-strip" aria-hidden="true">
+                    <span class="shs-dot"></span>
+                    <span>04 CORE STACKS · 02 LIVE SYSTEMS</span>
+                </div>
+            </div>
+
+            <!-- Section 1: Programming Skills & Coding Profiles -->
+            <div class="skills-section" id="programming-skills">
+                <div class="sub-section-head skills-nav-head">
+                    <div class="sub-pills skills-inner-pills" id="skills-inner-tabs" role="tablist" aria-label="Skills, Coding Profiles, and Projects Navigation">
+                        <button type="button" class="sub-pill active" role="tab" aria-selected="true" data-panel="skills-stack-panel">Programming Skills</button>
+                        <button type="button" class="sub-pill" role="tab" aria-selected="false" data-panel="coding-profiles-panel">Coding Profiles</button>
+                        <button type="button" class="sub-pill" role="tab" aria-selected="false" data-panel="projects-developed">Projects Developed</button>
+                    </div>
+                    <span class="sub-section-note" id="skills-section-note">Core languages, web engineering &amp; security foundations</span>
+                </div>
+
+                <!-- Inner Panel 1: Programming Skills (Default) -->
+                <div class="skills-tab-panel active" id="skills-stack-panel" role="tabpanel">
+                <div class="sub-grid">
+                    <article class="skill-core-card theme-cyan">
+                        <div class="sc-hud-top">
+                            <span>CORE 01 // JAVA</span>
+                            <span class="sc-live"><i></i>ACTIVE</span>
+                        </div>
+                        <div class="sc-body">
+                            <div class="sc-text">
+                                <span class="sub-card-k">LANGUAGE · OOP &amp; DSA</span>
+                                <h2>Java Programming</h2>
+                                <p>Building strong object-oriented architecture, algorithmic logic, and structured problem solving.</p>
+                            </div>
+                            <div class="sc-ring" style="--pct: 76;" aria-label="76% proficiency">
+                                <svg viewBox="0 0 60 60" width="66" height="66" aria-hidden="true">
+                                    <circle class="sc-ring-track" cx="30" cy="30" r="25"/>
+                                    <circle class="sc-ring-fill" cx="30" cy="30" r="25" stroke-dasharray="157" style="--dash-end:37.7"/>
+                                </svg>
+                                <span class="sc-ring-val">76%</span>
+                            </div>
+                        </div>
+                        <div class="sub-tags">
+                            <span>OOP</span>
+                            <span>DSA</span>
+                            <span>Problem Solving</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-core-card theme-violet">
+                        <div class="sc-hud-top">
+                            <span>CORE 02 // WEB</span>
+                            <span class="sc-live"><i></i>ACTIVE</span>
+                        </div>
+                        <div class="sc-body">
+                            <div class="sc-text">
+                                <span class="sub-card-k">FRONTEND · INTERACTIVE UI</span>
+                                <h2>Web Development</h2>
+                                <p>Crafting responsive interfaces, sleek dark UI architecture, and interactive 3D WebGL experiences.</p>
+                            </div>
+                            <div class="sc-ring" style="--pct: 82;" aria-label="82% proficiency">
+                                <svg viewBox="0 0 60 60" width="66" height="66" aria-hidden="true">
+                                    <circle class="sc-ring-track" cx="30" cy="30" r="25"/>
+                                    <circle class="sc-ring-fill" cx="30" cy="30" r="25" stroke-dasharray="157" style="--dash-end:28.3"/>
+                                </svg>
+                                <span class="sc-ring-val">82%</span>
+                            </div>
+                        </div>
+                        <div class="sub-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Three.js</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-core-card theme-violet">
+                        <div class="sc-hud-top">
+                            <span>CORE 03 // MOBILE</span>
+                            <span class="sc-live"><i></i>ACTIVE</span>
+                        </div>
+                        <div class="sc-body">
+                            <div class="sc-text">
+                                <span class="sub-card-k">CROSS-PLATFORM · FLUTTER</span>
+                                <h2>App Development</h2>
+                                <p>Developing sensor-driven mobile applications with Flutter, Dart, live GPS, and cloud backends.</p>
+                            </div>
+                            <div class="sc-ring" style="--pct: 64;" aria-label="64% proficiency">
+                                <svg viewBox="0 0 60 60" width="66" height="66" aria-hidden="true">
+                                    <circle class="sc-ring-track" cx="30" cy="30" r="25"/>
+                                    <circle class="sc-ring-fill" cx="30" cy="30" r="25" stroke-dasharray="157" style="--dash-end:56.5"/>
+                                </svg>
+                                <span class="sc-ring-val">64%</span>
+                            </div>
+                        </div>
+                        <div class="sub-tags">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Supabase</span>
+                            <span>Sensors</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-core-card theme-cyan">
+                        <div class="sc-hud-top">
+                            <span>CORE 04 // DEFENSE</span>
+                            <span class="sc-live"><i></i>ACTIVE</span>
+                        </div>
+                        <div class="sc-body">
+                            <div class="sc-text">
+                                <span class="sub-card-k">SECURITY · ENDPOINT LOGIC</span>
+                                <h2>Cybersecurity</h2>
+                                <p>Applying endpoint telemetry, threat scoring, and defensive engineering habits across real builds.</p>
+                            </div>
+                            <div class="sc-ring" style="--pct: 58;" aria-label="58% proficiency">
+                                <svg viewBox="0 0 60 60" width="66" height="66" aria-hidden="true">
+                                    <circle class="sc-ring-track" cx="30" cy="30" r="25"/>
+                                    <circle class="sc-ring-fill" cx="30" cy="30" r="25" stroke-dasharray="157" style="--dash-end:65.9"/>
+                                </svg>
+                                <span class="sc-ring-val">58%</span>
+                            </div>
+                        </div>
+                        <div class="sub-tags">
+                            <span>Sysmon</span>
+                            <span>Risk Scoring</span>
+                            <span>Threat Fusion</span>
+                        </div>
+                    </article>
+                </div>
+                </div>
+
+                <!-- Inner Panel 2: Coding Profiles (LeetCode, CodeChef, Codeforces, HackerRank) -->
+                <div class="skills-tab-panel" id="coding-profiles-panel" role="tabpanel">
+                    <div class="sub-grid">
+                        <a href="https://leetcode.com/u/SANDIRI_SAITEJA/" target="_blank" rel="noopener" class="skill-core-card cp-card theme-cyan" aria-label="Open LeetCode profile SANDIRI_SAITEJA">
+                            <div class="sc-hud-top">
+                                <span>CP 01 // LEETCODE</span>
+                                <span class="sc-live"><i></i>ACTIVE</span>
+                            </div>
+                            <div class="sc-body">
+                                <div class="sc-text">
+                                    <span class="sub-card-k">ALGORITHMS · DSA PREP</span>
+                                    <h2>LeetCode</h2>
+                                    <p>Practicing data structures, dynamic programming, trees, and timed coding interview patterns.</p>
+                                </div>
+                                <div class="cp-icon-badge" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fbbf24" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15 4L7 12l8 8"/>
+                                        <path d="M11 16h8"/>
+                                        <path d="M15.5 8.5L18 11"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="cp-handle-row">
+                                <span class="cp-handle">SANDIRI_SAITEJA</span>
+                                <span class="cp-redirect-cta">OPEN PROFILE &#8599;</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.codechef.com/users/san_saiteja" target="_blank" rel="noopener" class="skill-core-card cp-card theme-violet" aria-label="Open CodeChef profile san_saiteja">
+                            <div class="sc-hud-top">
+                                <span>CP 02 // CODECHEF</span>
+                                <span class="sc-live"><i></i>ACTIVE</span>
+                            </div>
+                            <div class="sc-body">
+                                <div class="sc-text">
+                                    <span class="sub-card-k">STARTERS · RATED CONTESTS</span>
+                                    <h2>CodeChef</h2>
+                                    <p>Sharpening speed, edge-case accuracy, and optimal complexity across rated competitive contests.</p>
+                                </div>
+                                <div class="cp-icon-badge" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 3l7 4v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V7l7-4z"/>
+                                        <path d="M9.5 12.2l1.8 1.8 3.6-3.8"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="cp-handle-row">
+                                <span class="cp-handle">san_saiteja</span>
+                                <span class="cp-redirect-cta">OPEN PROFILE &#8599;</span>
+                            </div>
+                        </a>
+
+                        <a href="https://codeforces.com/profile/sandiri_saiteja" target="_blank" rel="noopener" class="skill-core-card cp-card theme-violet" aria-label="Open Codeforces profile sandiri_saiteja">
+                            <div class="sc-hud-top">
+                                <span>CP 03 // CODEFORCES</span>
+                                <span class="sc-live"><i></i>ACTIVE</span>
+                            </div>
+                            <div class="sc-body">
+                                <div class="sc-text">
+                                    <span class="sub-card-k">COMPETITIVE · DIV ROUNDS</span>
+                                    <h2>Codeforces</h2>
+                                    <p>Building constructive algorithmic thinking and fast debugging under strict contest time limits.</p>
+                                </div>
+                                <div class="cp-icon-badge" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#e879f9" stroke-width="1.9" stroke-linecap="round">
+                                        <rect x="4" y="10" width="4" height="10" rx="1"/>
+                                        <rect x="10" y="5" width="4" height="15" rx="1"/>
+                                        <rect x="16" y="13" width="4" height="7" rx="1"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="cp-handle-row">
+                                <span class="cp-handle" id="cf-live-handle">sandiri_saiteja</span>
+                                <span class="cp-redirect-cta">OPEN PROFILE &#8599;</span>
+                            </div>
+                        </a>
+
+                        <button type="button" class="skill-core-card cp-card theme-cyan cp-unavailable" data-unavailable="HackerRank" aria-label="HackerRank (Not available)">
+                            <div class="sc-hud-top">
+                                <span>CP 04 // HACKERRANK</span>
+                                <span class="cp-status">NOT ADDED</span>
+                            </div>
+                            <div class="sc-body">
+                                <div class="sc-text">
+                                    <span class="sub-card-k">FOUNDATIONS · JAVA &amp; SQL</span>
+                                    <h2>HackerRank</h2>
+                                    <p>Java fundamentals and problem-solving platform card — click to check availability status.</p>
+                                </div>
+                                <div class="cp-icon-badge" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#34d399" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon points="12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5"/>
+                                        <path d="M9.5 9.5v5M14.5 9.5v5M9.5 12h5"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="cp-handle-row">
+                                <span class="cp-handle">Not linked yet</span>
+                                <span class="cp-redirect-cta">CHECK STATUS &rarr;</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Inner Panel 3: Projects Developed (THE GUARDIAN & CyberShieldAI) -->
+                <div class="skills-tab-panel" id="projects-developed" role="tabpanel">
+                    <div class="proj-holo-grid" id="projects-grid">
+                        <!-- Populated dynamically from PROJECTS_DATA in script.js -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="sub-page-nav">
+                <a href="achievements.html">&larr; 02. MY ACHIEVEMENTS</a>
+                <a href="journey.html">04. QUALIFICATIONS &rarr;</a>
+            </div>
+        </section>
+
+        <footer class="bottom-bar">
+            <button type="button" class="sound-toggle active" id="sound-toggle" aria-label="Toggle Ambient Sound" aria-pressed="true" title="Mute Background Music">
+                <span class="sound-icon-ring" aria-hidden="true">
+                    <svg class="icon-muted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+                    <svg class="icon-unmuted" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                </span>
+                <span class="sound-label">Mute music</span>
+            </button>
+            <span class="bottom-rule seg-1" aria-hidden="true"></span>
+            <span class="bottom-rule seg-2" aria-hidden="true"></span>
+            <div class="bottom-motto"><span>INNOVATION</span><span class="motto-dot">·</span><span>CREATIVITY</span><span class="motto-dot">·</span><span>IMPACT</span></div>
+            <span class="bottom-rule seg-3" aria-hidden="true"></span>
+        </footer>
+    </main>
+
+    <!-- Holographic Project Detail Popup Modal -->
+    <div class="ach-popup-backdrop" id="proj-popup-backdrop" aria-hidden="true">
+        <div class="ach-popup-card" id="proj-popup-card" role="dialog" aria-modal="true" aria-labelledby="pp-title">
+            <div class="ap-glow-border" aria-hidden="true"></div>
+            <button type="button" class="ap-close" id="pp-close" aria-label="Close Popup">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+
+            <div class="ap-header">
+                <span class="ap-code" id="pp-code">PROJECT 01</span>
+                <span class="ap-category" id="pp-category">CATEGORY</span>
+            </div>
+
+            <h2 class="ap-title" id="pp-title">Project Title</h2>
+            <p class="ap-subtitle" id="pp-subtitle">Stack &amp; Architecture</p>
+
+            <div class="ap-visual-banner" id="pp-visual-banner">
+                <div class="pp-banner-icon" id="pp-banner-icon" aria-hidden="true"></div>
+                <div class="pp-banner-meta">
+                    <span class="pp-banner-k" id="pp-banner-k">ARCHITECTURE OVERVIEW</span>
+                    <strong class="pp-banner-modules" id="pp-banner-modules">Core Modules</strong>
+                </div>
+            </div>
+
+            <p class="ap-desc" id="pp-desc">Full description here.</p>
+
+            <div class="ap-metrics" id="pp-metrics"></div>
+            <ul class="ap-points" id="pp-points"></ul>
+            <div class="ap-tags" id="pp-tags"></div>
+
+            <div class="ap-footer">
+                <button type="button" class="ap-nav-btn" id="pp-prev-btn">&larr; PREV PROJECT</button>
+                <button type="button" class="ap-nav-btn" id="pp-next-btn">NEXT PROJECT &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Unavailable Platform Popup Modal -->
+    <div class="unavail-modal" id="unavailable-modal" aria-hidden="true">
+        <div class="unavail-card" role="dialog" aria-modal="true" aria-labelledby="unavail-title">
+            <button type="button" class="unavail-close" id="unavail-close" aria-label="Close Popup">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </button>
+            <div class="unavail-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#ef4444" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+            </div>
+            <span class="unavail-platform" id="unavail-platform">PLATFORM</span>
+            <h2 class="unavail-title" id="unavail-title">Not available</h2>
+            <p class="unavail-sub">This platform profile is not added yet.</p>
+            <button type="button" class="unavail-ok" id="unavail-ok">OK, CLOSE</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
