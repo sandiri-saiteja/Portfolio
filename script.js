@@ -1297,7 +1297,7 @@ function initSubpageUI(signal) {
     }
 
     // Contact form delivery via Web3Forms (contact.html)
-    const WEB3FORMS_ACCESS_KEY = 'YOUR_WEB3FORMS_ACCESS_KEY';
+    const WEB3FORMS_ACCESS_KEY = '1f219b69-eb23-48eb-9114-02b00135c590';
     document.getElementById('sub-contact-form')?.addEventListener('submit', async e => {
         e.preventDefault();
         const form = e.target;
